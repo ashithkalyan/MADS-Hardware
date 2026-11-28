@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 11.12 0)
+			(at 0 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "AD4003BRMZ"
-			(at 0 -11.12 0)
+			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "18-bit 2 MSPS SAR ADC, SPI (acoustic ADC option B), MSOP-10"
+		(property "Description" "18-bit 2 MSPS differential SAR ADC, SPI, MSOP-10"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105,7 +105,7 @@
 				)
 			)
 		)
-		(property "Notes" "Architecture B only. Pinout from datasheet summary - verify vs datasheet"
+		(property "Notes" "VDD=1.8V core, VIO=3.3V digital I/O, REF=4.096V"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160,7 +160,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 10.16 270)
+				(at 0 10.16 270)
 				(length 2.54)
 				(name "VDD"
 					(effects
@@ -304,7 +304,7 @@
 				)
 			)
 			(pin power_in line
-				(at 1.27 10.16 270)
+				(at 2.54 10.16 270)
 				(length 2.54)
 				(name "VIO"
 					(effects
@@ -331,7 +331,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 16.2 0)
+			(at 0 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -341,7 +341,7 @@
 			)
 		)
 		(property "Value" "AD7746BRUZ"
-			(at 0 -16.2 0)
+			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -427,7 +427,7 @@
 				)
 			)
 		)
-		(property "Notes" "Pinout from datasheet summary - second person must verify vs datasheet Rev. before layout"
+		(property "Notes" "Verified vs Analog_ADC:AD7746 and datasheet"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -761,7 +761,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 8.58 0)
+			(at 0 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -771,7 +771,7 @@
 			)
 		)
 		(property "Value" "AD8515ARTZ"
-			(at 0 -8.58 0)
+			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -802,7 +802,7 @@
 				)
 			)
 		)
-		(property "Description" "RRIO op-amp (IDE excitation buffer), SOT-23-5"
+		(property "Description" "RRIO op-amp (IDE excitation buffer / triaxial guard follower), SOT-23-5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -857,7 +857,7 @@
 				)
 			)
 		)
-		(property "Notes" "Verify pinout vs datasheet"
+		(property "Notes" "Unity-gain stable CMOS RRIO amplifier (max supply 5.5V)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -993,7 +993,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 16.2 0)
+			(at 0 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1003,7 +1003,7 @@
 			)
 		)
 		(property "Value" "ADA4945-1ACPZ"
-			(at 0 -16.2 0)
+			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1034,7 +1034,7 @@
 				)
 			)
 		)
-		(property "Description" "Low-noise fully differential ADC driver (conditional ADC A path), LFCSP-16"
+		(property "Description" "Low-noise fully differential ADC driver for AD4003, LFCSP-16"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1089,7 +1089,7 @@
 				)
 			)
 		)
-		(property "Notes" "Conditional: Architecture A. Verify pinout vs datasheet"
+		(property "Notes" "Single-to-differential driver with VOCM=2.048V and output clamp"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1113,8 +1113,8 @@
 		)
 		(symbol "ADA4945-1ACPZ_0_1"
 			(rectangle
-				(start -7.62 12.7)
-				(end 7.62 -12.7)
+				(start -10.16 12.7)
+				(end 10.16 -12.7)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -1126,7 +1126,7 @@
 		)
 		(symbol "ADA4945-1ACPZ_1_1"
 			(pin passive line
-				(at -10.16 5.08 0)
+				(at -12.7 5.08 0)
 				(length 2.54)
 				(name "-FB"
 					(effects
@@ -1144,7 +1144,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 10.16 0)
+				(at -12.7 10.16 0)
 				(length 2.54)
 				(name "+IN"
 					(effects
@@ -1162,7 +1162,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 7.62 0)
+				(at -12.7 7.62 0)
 				(length 2.54)
 				(name "-IN"
 					(effects
@@ -1180,7 +1180,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 2.54 0)
+				(at -12.7 2.54 0)
 				(length 2.54)
 				(name "+FB"
 					(effects
@@ -1198,7 +1198,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -2.54 0)
+				(at -12.7 -2.54 0)
 				(length 2.54)
 				(name "MODE"
 					(effects
@@ -1218,7 +1218,7 @@
 			(pin power_in line
 				(at -2.54 15.24 270)
 				(length 2.54)
-				(name "+VS"
+				(name "+VS1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1234,7 +1234,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 10.16 5.08 180)
+				(at 12.7 5.08 180)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -1252,7 +1252,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -5.08 0)
+				(at -12.7 -5.08 0)
 				(length 2.54)
 				(name "+VCLAMP"
 					(effects
@@ -1270,7 +1270,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -7.62 0)
+				(at -12.7 -7.62 0)
 				(length 2.54)
 				(name "-VCLAMP"
 					(effects
@@ -1288,7 +1288,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 0 0)
+				(at -12.7 0 0)
 				(length 2.54)
 				(name "VOCM"
 					(effects
@@ -1308,7 +1308,7 @@
 			(pin power_in line
 				(at -2.54 -15.24 90)
 				(length 2.54)
-				(name "-VS"
+				(name "-VS1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1326,7 +1326,7 @@
 			(pin passive line
 				(at 0 -15.24 90)
 				(length 2.54)
-				(name "-VS"
+				(name "-VS2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1344,7 +1344,7 @@
 			(pin passive line
 				(at 0 15.24 270)
 				(length 2.54)
-				(name "+VS"
+				(name "+VS2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1362,7 +1362,7 @@
 			(pin passive line
 				(at 2.54 15.24 270)
 				(length 2.54)
-				(name "+VS"
+				(name "+VS3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1378,7 +1378,7 @@
 				)
 			)
 			(pin output line
-				(at 10.16 7.62 180)
+				(at 12.7 7.62 180)
 				(length 2.54)
 				(name "-OUT"
 					(effects
@@ -1396,7 +1396,7 @@
 				)
 			)
 			(pin output line
-				(at 10.16 10.16 180)
+				(at 12.7 10.16 180)
 				(length 2.54)
 				(name "+OUT"
 					(effects
@@ -1441,7 +1441,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 13.66 0)
+			(at 0 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1451,7 +1451,7 @@
 			)
 		)
 		(property "Value" "ADR4540BRZ"
-			(at 0 -13.66 0)
+			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1537,7 +1537,7 @@
 				)
 			)
 		)
-		(property "Notes" "For AD4003 REF. Verify pinout vs datasheet"
+		(property "Notes" "Drives AD4003 REF and 2.048V VOCM divider"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1576,7 +1576,7 @@
 			(pin no_connect line
 				(at 10.16 5.08 180)
 				(length 2.54)
-				(name "NC"
+				(name "NC1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1612,7 +1612,7 @@
 			(pin no_connect line
 				(at 10.16 2.54 180)
 				(length 2.54)
-				(name "NC"
+				(name "NC3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1648,7 +1648,7 @@
 			(pin no_connect line
 				(at 10.16 0 180)
 				(length 2.54)
-				(name "NC"
+				(name "NC5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1684,7 +1684,7 @@
 			(pin no_connect line
 				(at 10.16 -2.54 180)
 				(length 2.54)
-				(name "NC"
+				(name "NC7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1702,7 +1702,7 @@
 			(pin no_connect line
 				(at 10.16 -5.08 180)
 				(length 2.54)
-				(name "NC"
+				(name "NC8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1727,7 +1727,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 16.2 0)
+			(at 0 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1737,7 +1737,7 @@
 			)
 		)
 		(property "Value" "ISOW7741DFMR"
-			(at 0 -16.2 0)
+			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1823,7 +1823,7 @@
 				)
 			)
 		)
-		(property "Notes" "Verify channel direction (3/1 for CAN TXD/RXD/STB) before ordering"
+		(property "Notes" "VSEL=GND2 selects 3.3V isolated output for TCAN334D"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1847,8 +1847,8 @@
 		)
 		(symbol "ISOW7741DFMR_0_1"
 			(rectangle
-				(start -7.62 12.7)
-				(end 7.62 -12.7)
+				(start -10.16 12.7)
+				(end 10.16 -12.7)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -1860,7 +1860,7 @@
 		)
 		(symbol "ISOW7741DFMR_1_1"
 			(pin power_in line
-				(at -10.16 10.16 0)
+				(at -12.7 10.16 0)
 				(length 2.54)
 				(name "VIO"
 					(effects
@@ -1878,7 +1878,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 7.62 0)
+				(at -12.7 7.62 0)
 				(length 2.54)
 				(name "INA"
 					(effects
@@ -1896,7 +1896,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 5.08 0)
+				(at -12.7 5.08 0)
 				(length 2.54)
 				(name "INB"
 					(effects
@@ -1914,7 +1914,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 2.54 0)
+				(at -12.7 2.54 0)
 				(length 2.54)
 				(name "INC"
 					(effects
@@ -1932,7 +1932,7 @@
 				)
 			)
 			(pin output line
-				(at -10.16 0 0)
+				(at -12.7 0 0)
 				(length 2.54)
 				(name "OUTD"
 					(effects
@@ -1950,7 +1950,7 @@
 				)
 			)
 			(pin power_in line
-				(at -3.81 -15.24 90)
+				(at -2.54 -15.24 90)
 				(length 2.54)
 				(name "GNDIO"
 					(effects
@@ -1968,7 +1968,7 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -2.54 0)
+				(at -12.7 -2.54 0)
 				(length 2.54)
 				(name "EN_IO1"
 					(effects
@@ -1986,7 +1986,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -10.16 -5.08 0)
+				(at -12.7 -5.08 0)
 				(length 2.54)
 				(name "EN/FLT"
 					(effects
@@ -2022,7 +2022,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 -15.24 90)
+				(at 0 -15.24 90)
 				(length 2.54)
 				(name "GND1"
 					(effects
@@ -2040,7 +2040,7 @@
 				)
 			)
 			(pin power_out line
-				(at 1.27 -15.24 90)
+				(at 2.54 -15.24 90)
 				(length 2.54)
 				(name "GND2"
 					(effects
@@ -2058,7 +2058,7 @@
 				)
 			)
 			(pin power_out line
-				(at 10.16 -7.62 180)
+				(at 12.7 -7.62 180)
 				(length 2.54)
 				(name "VISOOUT"
 					(effects
@@ -2076,7 +2076,7 @@
 				)
 			)
 			(pin input line
-				(at 10.16 -5.08 180)
+				(at 12.7 -5.08 180)
 				(length 2.54)
 				(name "VSEL"
 					(effects
@@ -2094,7 +2094,7 @@
 				)
 			)
 			(pin input line
-				(at 10.16 -2.54 180)
+				(at 12.7 -2.54 180)
 				(length 2.54)
 				(name "EN_IO2"
 					(effects
@@ -2112,7 +2112,7 @@
 				)
 			)
 			(pin power_in line
-				(at 3.81 -15.24 90)
+				(at 5.08 -15.24 90)
 				(length 2.54)
 				(name "GISOIN"
 					(effects
@@ -2130,7 +2130,7 @@
 				)
 			)
 			(pin input line
-				(at 10.16 0 180)
+				(at 12.7 0 180)
 				(length 2.54)
 				(name "IND"
 					(effects
@@ -2148,7 +2148,7 @@
 				)
 			)
 			(pin output line
-				(at 10.16 2.54 180)
+				(at 12.7 2.54 180)
 				(length 2.54)
 				(name "OUTC"
 					(effects
@@ -2166,7 +2166,7 @@
 				)
 			)
 			(pin output line
-				(at 10.16 5.08 180)
+				(at 12.7 5.08 180)
 				(length 2.54)
 				(name "OUTB"
 					(effects
@@ -2184,7 +2184,7 @@
 				)
 			)
 			(pin output line
-				(at 10.16 7.62 180)
+				(at 12.7 7.62 180)
 				(length 2.54)
 				(name "OUTA"
 					(effects
@@ -2202,7 +2202,7 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 10.16 180)
+				(at 12.7 10.16 180)
 				(length 2.54)
 				(name "VISOIN"
 					(effects
@@ -2229,7 +2229,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 11.12 0)
+			(at 0 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2239,7 +2239,7 @@
 			)
 		)
 		(property "Value" "LM27761DSGR"
-			(at 0 -11.12 0)
+			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2270,7 +2270,7 @@
 				)
 			)
 		)
-		(property "Description" "Low-noise regulated switched-capacitor voltage inverter (-5V rail), WSON-8"
+		(property "Description" "Switched-capacitor voltage inverter (pre-inverter for TPS7A33 -5V_A rail), WSON-8"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2325,7 +2325,7 @@
 				)
 			)
 		)
-		(property "Notes" "Only if negative rail required. Verify pinout vs datasheet"
+		(property "Notes" "Max VIN = 5.5V; CPOUT (-5.3V) feeds TPS7A3301RGW IN"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2380,7 +2380,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 -10.16 90)
+				(at 0 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -2506,7 +2506,7 @@
 				)
 			)
 			(pin power_in line
-				(at 1.27 -10.16 90)
+				(at 2.54 -10.16 90)
 				(length 2.54)
 				(name "EP"
 					(effects
@@ -2533,7 +2533,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 13.66 0)
+			(at 0 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2543,7 +2543,7 @@
 			)
 		)
 		(property "Value" "LM27762DSSR"
-			(at 0 -13.66 0)
+			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2629,7 +2629,7 @@
 				)
 			)
 		)
-		(property "Notes" "Alternative to LM27761. Verify pinout vs datasheet"
+		(property "Notes" "Alternative to LM27761 (max VIN = 5.5V)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2720,7 +2720,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 -12.7 90)
+				(at 0 -12.7 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -2882,7 +2882,7 @@
 				)
 			)
 			(pin power_in line
-				(at 1.27 -12.7 90)
+				(at 2.54 -12.7 90)
 				(length 2.54)
 				(name "EP"
 					(effects
@@ -2902,6 +2902,292 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "OPA2890ID"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA2890ID"
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa2890.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual 250 MHz low-noise op-amp (4th-order 100-500 kHz MFB band-pass filter), SOIC-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "OPA2890ID"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MADS_Category" "IC/OpAmp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified_By" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Dual +/-5V rated wideband op-amp for 2-stage MFB BPF"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "dual opamp filter MFB"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "OPA2890ID_0_1"
+			(rectangle
+				(start -7.62 7.62)
+				(end 7.62 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "OPA2890ID_1_1"
+			(pin output line
+				(at 10.16 5.08 180)
+				(length 2.54)
+				(name "OUTA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 5.08 0)
+				(length 2.54)
+				(name "-INA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "+INA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "+INB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 0 0)
+				(length 2.54)
+				(name "-INB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "OUTB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 10.16 270)
+				(length 2.54)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "OPA657U"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2909,7 +3195,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 11.12 0)
+			(at 0 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2919,7 +3205,7 @@
 			)
 		)
 		(property "Value" "OPA657U"
-			(at 0 -11.12 0)
+			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2950,7 +3236,7 @@
 				)
 			)
 		)
-		(property "Description" "FET-input wideband op-amp (piezo charge amplifier), SOIC-8"
+		(property "Description" "1.6 GHz JFET-input op-amp (piezo charge amplifier), SOIC-8"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3005,7 +3291,7 @@
 				)
 			)
 		)
-		(property "Notes" "Verify pinout vs datasheet"
+		(property "Notes" "Decompensated (min noise gain >= 7 V/V; satisfied by Cs_PZT/Cf >= 10)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3044,7 +3330,7 @@
 			(pin no_connect line
 				(at 10.16 2.54 180)
 				(length 2.54)
-				(name "NC"
+				(name "NC1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3116,7 +3402,7 @@
 			(pin no_connect line
 				(at 10.16 0 180)
 				(length 2.54)
-				(name "NC"
+				(name "NC5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3170,7 +3456,7 @@
 			(pin no_connect line
 				(at 10.16 -2.54 180)
 				(length 2.54)
-				(name "NC"
+				(name "NC8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3188,6 +3474,1300 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "STM32G474RET6"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "STM32G474RET6"
+			(at 0 -40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g474re.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "170 MHz Arm Cortex-M4F MCU, 512KB Flash, 128KB SRAM, HRTIM, FMAC, CORDIC, FDCAN, LQFP-64"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "STM32G474RET6"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MADS_Category" "IC/MCU"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified_By" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Verified pin numbers 1..64 against ST LQFP-64 datasheet & KiCad MCU_ST_STM32G4:STM32G474RETx"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "STM32G4 MCU DSP HRTIM FDCAN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "STM32G474RET6_0_1"
+			(rectangle
+				(start -15.24 35.56)
+				(end 15.24 -35.56)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "STM32G474RET6_1_1"
+			(pin power_in line
+				(at -7.62 38.1 270)
+				(length 2.54)
+				(name "VBAT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 7.62 0)
+				(length 2.54)
+				(name "PC13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -27.94 0)
+				(length 2.54)
+				(name "PC14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -30.48 0)
+				(length 2.54)
+				(name "PC15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 33.02 0)
+				(length 2.54)
+				(name "PF0_OSC_IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 30.48 0)
+				(length 2.54)
+				(name "PF1_OSC_OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 27.94 0)
+				(length 2.54)
+				(name "PG10_NRST"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 12.7 180)
+				(length 2.54)
+				(name "PC0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 10.16 180)
+				(length 2.54)
+				(name "PC1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 7.62 180)
+				(length 2.54)
+				(name "PC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 5.08 180)
+				(length 2.54)
+				(name "PC3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 5.08 0)
+				(length 2.54)
+				(name "PA0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 2.54 0)
+				(length 2.54)
+				(name "PA1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 0 0)
+				(length 2.54)
+				(name "PA2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -38.1 90)
+				(length 2.54)
+				(name "VSS1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 38.1 270)
+				(length 2.54)
+				(name "VDD1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -2.54 0)
+				(length 2.54)
+				(name "PA3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -5.08 0)
+				(length 2.54)
+				(name "PA4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 22.86 0)
+				(length 2.54)
+				(name "PA5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 20.32 0)
+				(length 2.54)
+				(name "PA6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 17.78 0)
+				(length 2.54)
+				(name "PA7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 27.94 180)
+				(length 2.54)
+				(name "PC4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 2.54 180)
+				(length 2.54)
+				(name "PC5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 15.24 0)
+				(length 2.54)
+				(name "PB0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -7.62 0)
+				(length 2.54)
+				(name "PB1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -10.16 0)
+				(length 2.54)
+				(name "PB2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 -38.1 90)
+				(length 2.54)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 38.1 270)
+				(length 2.54)
+				(name "VREF+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 38.1 270)
+				(length 2.54)
+				(name "VDDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -12.7 0)
+				(length 2.54)
+				(name "PB10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 -38.1 90)
+				(length 2.54)
+				(name "VSS2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 38.1 270)
+				(length 2.54)
+				(name "VDD2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -15.24 0)
+				(length 2.54)
+				(name "PB11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -17.78 0)
+				(length 2.54)
+				(name "PB12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -20.32 0)
+				(length 2.54)
+				(name "PB13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -22.86 0)
+				(length 2.54)
+				(name "PB14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -25.4 0)
+				(length 2.54)
+				(name "PB15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 0 180)
+				(length 2.54)
+				(name "PC6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -2.54 180)
+				(length 2.54)
+				(name "PC7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -5.08 180)
+				(length 2.54)
+				(name "PC8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -7.62 180)
+				(length 2.54)
+				(name "PC9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 25.4 0)
+				(length 2.54)
+				(name "PA8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 25.4 180)
+				(length 2.54)
+				(name "PA9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 22.86 180)
+				(length 2.54)
+				(name "PA10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 33.02 180)
+				(length 2.54)
+				(name "PA11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 30.48 180)
+				(length 2.54)
+				(name "PA12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -38.1 90)
+				(length 2.54)
+				(name "VSS3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "47"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 38.1 270)
+				(length 2.54)
+				(name "VDD3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 20.32 180)
+				(length 2.54)
+				(name "PA13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "49"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 17.78 180)
+				(length 2.54)
+				(name "PA14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "50"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -10.16 180)
+				(length 2.54)
+				(name "PA15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "51"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -12.7 180)
+				(length 2.54)
+				(name "PC10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "52"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -15.24 180)
+				(length 2.54)
+				(name "PC11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "53"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -17.78 180)
+				(length 2.54)
+				(name "PC12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "54"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -20.32 180)
+				(length 2.54)
+				(name "PD2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "55"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 15.24 180)
+				(length 2.54)
+				(name "PB3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "56"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -22.86 180)
+				(length 2.54)
+				(name "PB4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "57"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -25.4 180)
+				(length 2.54)
+				(name "PB5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "58"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -27.94 180)
+				(length 2.54)
+				(name "PB6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "59"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -30.48 180)
+				(length 2.54)
+				(name "PB7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "60"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 12.7 0)
+				(length 2.54)
+				(name "PB8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "61"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 10.16 0)
+				(length 2.54)
+				(name "PB9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "62"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -38.1 90)
+				(length 2.54)
+				(name "VSS4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "63"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 38.1 270)
+				(length 2.54)
+				(name "VDD4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "64"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "TCAN334D"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3195,7 +4775,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 11.12 0)
+			(at 0 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3205,7 +4785,7 @@
 			)
 		)
 		(property "Value" "TCAN334D"
-			(at 0 -11.12 0)
+			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3291,7 +4871,7 @@
 				)
 			)
 		)
-		(property "Notes" "Verify pinout vs TI TCAN334 datasheet"
+		(property "Notes" "Powered from isolated +3V3_ISO / GND_ISO domain"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3481,7 +5061,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 8.58 0)
+			(at 0 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3491,7 +5071,7 @@
 			)
 		)
 		(property "Value" "TLV1117-33"
-			(at 0 -8.58 0)
+			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3522,7 +5102,7 @@
 				)
 			)
 		)
-		(property "Description" "800mA LDO fixed 3.3V (alternative to TLV75733), SOT-223"
+		(property "Description" "800mA LDO fixed 3.3V (15V-input alternative to TLV75733), SOT-223"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3577,7 +5157,7 @@
 				)
 			)
 		)
-		(property "Notes" "Alternative to TLV75733 - team to choose one. Verify pinout"
+		(property "Notes" "Alternative 3.3V regulator"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3670,14 +5250,14 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TLV75733PDBV"
+	(symbol "TLV75718PDBV"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 8.58 0)
+			(at 0 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3686,8 +5266,8 @@
 				)
 			)
 		)
-		(property "Value" "TLV75733PDBV"
-			(at 0 -8.58 0)
+		(property "Value" "TLV75718PDBV"
+			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3718,7 +5298,239 @@
 				)
 			)
 		)
-		(property "Description" "1A LDO, fixed 3.3V (digital rail), SOT-23-5"
+		(property "Description" "1A LDO, fixed 1.8V (+1.8V AD4003 core rail), SOT-23-5"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLV75718PDBVR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MADS_Category" "IC/Power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified_By" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Fed from +3.3V rail to supply AD4003 1.8V VDD"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LDO 1.8V AD4003"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TLV75718PDBV_0_1"
+			(rectangle
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TLV75718PDBV_1_1"
+			(pin power_in line
+				(at 0 7.62 270)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at -10.16 0 0)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TLV75733PDBV"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV75733PDBV"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv757p.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1A LDO, fixed 3.3V (+3.3V digital rail, max VIN=5.5V), SOT-23-5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3773,7 +5585,7 @@
 				)
 			)
 		)
-		(property "Notes" "Verify pinout vs datasheet"
+		(property "Notes" "Fed from +5.41V intermediate rail (<5.5V max VIN)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3797,8 +5609,8 @@
 		)
 		(symbol "TLV75733PDBV_0_1"
 			(rectangle
-				(start -5.08 5.08)
-				(end 5.08 -5.08)
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -3846,7 +5658,7 @@
 				)
 			)
 			(pin input line
-				(at -7.62 2.54 0)
+				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "EN"
 					(effects
@@ -3864,7 +5676,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -7.62 0 0)
+				(at -10.16 0 0)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -3882,7 +5694,7 @@
 				)
 			)
 			(pin power_out line
-				(at 7.62 2.54 180)
+				(at 10.16 2.54 180)
 				(length 2.54)
 				(name "OUT"
 					(effects
@@ -3909,7 +5721,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 11.12 0)
+			(at 0 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3919,7 +5731,7 @@
 			)
 		)
 		(property "Value" "TPS54331DDA"
-			(at 0 -11.12 0)
+			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3950,7 +5762,7 @@
 				)
 			)
 		)
-		(property "Description" "3A 28V-max buck converter (+5V rail), SOIC-8 PowerPAD"
+		(property "Description" "3A 28V-max step-down buck converter (5.41V intermediate pre-regulator), SOIC-8 PowerPAD"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4005,7 +5817,7 @@
 				)
 			)
 		)
-		(property "Notes" "HOLD-POINT: 28V max operating input (30V abs max) - check vs 24V supply + TVS clamp. Verify pinout"
+		(property "Notes" "HOLD-POINT: 28V max operating input (30V abs max) - verify surge clamp vs 24V supply"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4016,7 +5828,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "buck regulator 5V"
+		(property "ki_keywords" "buck regulator"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4150,7 +5962,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 -10.16 90)
+				(at 0 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -4186,7 +5998,7 @@
 				)
 			)
 			(pin power_in line
-				(at 1.27 -10.16 90)
+				(at 2.54 -10.16 90)
 				(length 2.54)
 				(name "EP"
 					(effects
@@ -4213,7 +6025,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 11.12 0)
+			(at 0 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4223,7 +6035,7 @@
 			)
 		)
 		(property "Value" "TPS7A3301RGW"
-			(at 0 -11.12 0)
+			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4254,7 +6066,7 @@
 				)
 			)
 		)
-		(property "Description" "1A ultra-low-noise negative LDO, adjustable (-5V post-regulator), VQFN-20"
+		(property "Description" "1A ultra-low-noise negative LDO (-5V_A analog rail), VQFN-20"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4309,7 +6121,7 @@
 				)
 			)
 		)
-		(property "Notes" "Use with LM27762 if ultra-low-noise -5V needed. Verify pinout vs datasheet"
+		(property "Notes" "Rfb1=324k, Rfb2=100k sets VOUT = -1.18*(1+3.24) = -5.00V"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4348,7 +6160,7 @@
 			(pin power_out line
 				(at 10.16 5.08 180)
 				(length 2.54)
-				(name "OUT"
+				(name "OUT1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4382,7 +6194,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 -10.16 90)
+				(at 0 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -4438,7 +6250,7 @@
 			(pin power_in line
 				(at -10.16 5.08 0)
 				(length 2.54)
-				(name "IN"
+				(name "IN1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4456,7 +6268,7 @@
 			(pin passive line
 				(at -10.16 2.54 0)
 				(length 2.54)
-				(name "IN"
+				(name "IN2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4474,7 +6286,7 @@
 			(pin passive line
 				(at 10.16 2.54 180)
 				(length 2.54)
-				(name "OUT"
+				(name "OUT2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4490,7 +6302,455 @@
 				)
 			)
 			(pin power_in line
-				(at 1.27 -10.16 90)
+				(at 2.54 -10.16 90)
+				(length 2.54)
+				(name "EP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TPS7A4700RGW"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS7A4700RGW"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:Texas_RGW0020A_VQFN-20-1EP_5x5mm_P0.65mm_EP3.15x3.15mm_ThermalVias"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a47.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1A 4.17-uVRMS ultra-low-noise positive LDO (+5V_A analog rail), VQFN-20"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS7A4700RGWR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MADS_Category" "IC/Power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified_By" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "ANY-OUT: ground pins 6 (3.2V) and 10 (0.4V) for 1.4+3.2+0.4 = 5.00V output"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "low noise LDO +5VA ANY-OUT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TPS7A4700RGW_0_1"
+			(rectangle
+				(start -10.16 17.78)
+				(end 10.16 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS7A4700RGW_1_1"
+			(pin power_out line
+				(at 12.7 15.24 180)
+				(length 2.54)
+				(name "OUT1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 10.16 180)
+				(length 2.54)
+				(name "SENSE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "6P4V1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "6P4V2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 5.08 0)
+				(length 2.54)
+				(name "3P2V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -20.32 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "1P6V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -7.62 0)
+				(length 2.54)
+				(name "0P8V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "0P4V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "0P2V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -12.7 0)
+				(length 2.54)
+				(name "0P1V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 10.16 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "NR"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 15.24 0)
+				(length 2.54)
+				(name "IN1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 12.7 0)
+				(length 2.54)
+				(name "IN2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 12.7 180)
+				(length 2.54)
+				(name "OUT2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -20.32 90)
 				(length 2.54)
 				(name "EP"
 					(effects

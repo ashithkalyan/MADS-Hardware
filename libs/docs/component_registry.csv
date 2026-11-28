@@ -1,41 +1,34 @@
 Req_No,Component,Library_Symbol,Footprint_Source,Status,Notes
-1,PZT 5H element,MADS_Sensor:PZT5H_AE_Sensor,placeholder header,In library,Interface symbol only - physical part is mechanical
-2,316 stainless IDE electrodes,MADS_Sensor:IDE_Grease_Probe,placeholder header,In library,Interface symbol only
+1,PZT 5H element + Triax J1,MADS_Sensor:PZT5H_AE_Sensor,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,In library & Sheet 3,3-pin triaxial interface (AE_CORE / GUARD / CHASSIS); replace placeholder header when bulkhead MPN fixed
+2,316L stainless IDE grease probe J2,MADS_Sensor:IDE_Grease_Probe,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,In library & Sheet 4,3-pin probe interface (DRIVE_EXC / SENSE_IN / SHIELD_GUARD)
 3,PEEK probe tip,-,-,Mechanical only,No schematic symbol
-4,Triaxial PTFE cable,MADS_Sensor:IDE_Grease_Probe,-,In library,Represented by SIG/GUARD/SHIELD pins
-6-8 10-14,Probe body / spring / O-rings / enclosure / gasket / fasteners / brackets / standoffs / glands,-,-,Mechanical only,Track in mechanical BOM not schematic
-15,Conductive epoxy,-,-,Mechanical only,Assembly consumable
-16,OPA657,MADS_IC:OPA657U,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library,Pinout needs 2nd-person verification
-17,AD8515,MADS_IC:AD8515ARTZ,Package_TO_SOT_SMD:SOT-23-5,In library,Pinout needs 2nd-person verification
-18,ADA4945-1,MADS_IC:ADA4945-1ACPZ,Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias,In library,Conditional (Architecture A) - verify LFCSP-16 pinout vs datasheet
-19-22,Filter R/C parts,MADS_Passive:R_MF_0603 / C_NP0_0603 / C_X7R_0603,stock 0603,In library,Set Value+Tolerance per instance
-23,I2C pull-ups,MADS_Passive:R_0603,stock 0603,In library,
-24,100nF + 10uF X7R,MADS_Passive:C_X7R_0603 / C_X7R_0805,stock,In library,
-25,Bulk capacitor X7R,MADS_Passive:C_X7R_0805,stock,In library,Voltage rating per rail
-26,Buck inductor / chokes,MADS_Passive:L_Power,TBD,In library,Footprint set when part chosen
-27,Ferrite beads,MADS_Passive:FerriteBead_0603,stock,In library,
-28,AD7746,MADS_IC:AD7746BRUZ,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,In library,Pinout needs 2nd-person verification
-29-30,R1/R2 range network and reference caps,MADS_Passive,stock,In library,Values TBD in schematic
-31,Precision voltage reference (4.096V),MADS_IC:ADR4540BRZ,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library,For AD4003 REF - verify pinout vs datasheet
-32,AD4003,MADS_IC:AD4003BRMZ,Package_SO:MSOP-10_3x3mm_P0.5mm,In library,Architecture B only - verify pinout vs datasheet
-33,STM32G431CB,KiCad stock MCU_ST_STM32G4:STM32G431CBUx,stock,Use KiCad stock,Do not duplicate
-34,FPGA MachXO3LF-6900,-,-,PENDING,Package TBD - AD7625 Architecture A only
--,AD7625,-,-,PENDING,Architecture A - add when chosen
-37,SWD header,MADS_Connector:J_SWD_5P,stock,In library,
-38,UART header,MADS_Connector:J_UART_3P,stock,In library,
-39,Status LED + resistor,MADS_Passive:LED_0603 + R_0603,stock,In library,
-40,Test points / cal header,MADS_Connector:TestPoint / J_Cal_2P,stock,In library,
-41,12-24V input (J2),MADS_Connector:J_Power_2P,stock,In library,
-42,TPS54331,MADS_IC:TPS54331DDA,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.81mm,In library,HOLD-POINT 28V max input - verify pinout
-43,TLV75733 / TLV1117-33,MADS_IC:TLV75733PDBV / TLV1117-33,stock,In library,Pick one
-44,LM27761 / LM27762 + TPS7A33,MADS_IC:LM27761DSGR / LM27762DSSR / TPS7A3301RGW,stock WSON/VQFN,In library,Verify pinouts vs datasheets before layout
-45,PTC fuse,MADS_Passive:Fuse_PTC_1812,stock,In library,Rating TBD
-46,TVS,MADS_Passive:TVS_SMB,Diode_SMD:D_SMB,In library,HOLD-POINT clamp vs 28V
-47,Reverse polarity P-MOSFET,MADS_Passive:Q_PMOS_RPP_SOT23,Package_TO_SOT_SMD:SOT-23,In library,Verify GSD pinout vs chosen MPN
-48-49,Power filter parts / flying caps,MADS_Passive,stock,In library,
-50,Common-mode choke,MADS_Passive:L_CMC_4P,Inductor_SMD:L_CommonModeChoke_Coilank_ACM2012,In library,Optional EMI filter - verify footprint vs chosen MPN
-51,Digital isolator + isolated DC/DC,MADS_IC:ISOW7741DFMR,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm,In library,Verify 3/1 channel direction for CAN TXD/RXD/STB
-52,CAN-FD transceiver U9 TCAN334,MADS_IC:TCAN334D,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library,Verify pinout vs TI TCAN334 datasheet
-53,J2 power connector,MADS_Connector:J_Power_2P,stock,In library,
-54,J3 CAN-FD connector,MADS_Connector:J_CAN_3P,stock,In library,
-55-59,M10 bulkhead / cabling / IDC / glands,-,-,PENDING / Mechanical,Not verified
+4,Triaxial PTFE cable,MADS_Sensor:PZT5H_AE_Sensor,-,In library & Sheet 3,Driven guard via U2 (AD8515ARTZ) + R3 (22R)
+6-15,Probe body / spring / O-rings / enclosure / gasket / fasteners / brackets / standoffs / glands / epoxy,-,-,Mechanical only,Track in mechanical BOM
+16,OPA657 charge amplifier U1,MADS_IC:OPA657U,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library & Sheet 3,Cf=10pF NP0 || Rf=100M (fc=159 Hz)
+17,AD8515 RRIO buffer U2 / U7,MADS_IC:AD8515ARTZ,Package_TO_SOT_SMD:SOT-23-5,In library & Sheets 3-4,Used as U2 (triaxial guard follower) and U7 (CGS excitation buffer)
+18,ADA4945-1 differential ADC driver U4,MADS_IC:ADA4945-1ACPZ,Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias,In library & Sheet 3,Drives AD4003 with VOCM=2.048V and +VCLAMP=4.096V / -VCLAMP=GNDA
+19,100-500 kHz 4th-order MFB BPF U3,MADS_IC:OPA2890ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library & Sheet 3,2-stage MFB Butterworth (LPF fc=503 kHz + HPF fc=99.7 kHz; +20 dB gain)
+20-25,Precision R_MF_0603 / C_NP0_0603 / C_X7R_0603 / C_X7R_0805,MADS_Passive:*,stock 0603/0805,In library & Sheets 2-5,All filter/divider/decoupling passives placed with exact E96/NP0/X7R values
+26,Buck & Pi-filter shielded inductors L1 / L2,MADS_Passive:L_Power,Inductor_SMD:L_Bourns_SRN6045TA,In library & Sheet 2,L1=15uH buck inductor; L2=4.7uH Pi EMI filter inductor
+27,Ferrite beads FB1 / FB2 / FB3,MADS_Passive:FerriteBead_0603,Inductor_SMD:L_0603_1608Metric,In library & Sheets 4-5,Isolates +3V3_CGS, +3V3_MCU_A (VDDA), and +3V3_ISO rails
+28,AD7746 24-bit CDC U8,MADS_IC:AD7746BRUZ,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,In library & Sheet 4,I2C1 + RDY interrupt to STM32G474RET6
+29,IDE range-extension R17/R18,MADS_Passive:R_MF_0603,Resistor_SMD:R_0603_1608Metric,In library & Sheet 4,R17=10k 0.1% & R18=2.2k 0.1% (0.180x scaling per ADI CN-0129)
+31,4.096V precision voltage reference U6,MADS_IC:ADR4540BRZ,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library & Sheet 3,Supplies AD4003 REF and R9/R10 2.048V VOCM divider
+32,AD4003 18-bit 2 MSPS SAR ADC U5,MADS_IC:AD4003BRMZ,Package_SO:MSOP-10_3x3mm_P0.5mm,In library & Sheet 3,VDD=1.8V, VIO=3.3V, 22R+1.2nF kickback filter, SPI1 + HRTIM CNV
+33,STM32G474RET6 170 MHz Cortex-M4F MCU U9,MADS_IC:STM32G474RET6,Package_QFP:LQFP-64_10x10mm_P0.5mm,In library & Sheet 5,Verified LQFP-64 pinout + Y1 24MHz HSE crystal (Crystal_24MHz_3225)
+34,FPGA / AD7625 (Architecture A option),-,-,Not used in Arch B,Current build uses Architecture B (AD4003 + STM32G474RET6 HRTIM+DMA)
+37,SWD programming header J4,MADS_Connector:J_SWD_5P,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,In library & Sheet 5,3V3 / SWDIO / SWCLK / NRST / GND
+38,UART telemetry header J6,MADS_Connector:J_UART_3P,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,In library & Sheet 5,USART1_TX / USART1_RX / GND
+39,Status LEDs D4 / D5 / D6 + R34-R36,MADS_Passive:LED_0603 + R_0603,LED_SMD:LED_0603_1608Metric,In library & Sheet 5,Green (PC0) / Amber (PC1) / Red (PC2)
+40,Test points TP1-TP4 & Cal header J7,MADS_Connector:TestPoint / J_Cal_2P,stock,In library & Sheets 2-4,J7 switches 22pF 0.5% NP0 reference cap across CGS probe
+41,24V DC input terminal J5,MADS_Connector:J_Power_2P,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal,In library & Sheet 2,24V nominal field input
+42,TPS54331 buck converter U10 + D2 B340A,MADS_IC:TPS54331DDA + D_Schottky_SMA,Package_SO:SOIC-8-1EP,In library & Sheet 2,Outputs +5.41V intermediate bus (<5.5V max VIN of downstream ICs); HOLD-POINT 28V max VIN
+43,Low-noise +5V_A (U11) / +3.3V (U13) / +1.8V (U14) LDOs,MADS_IC:TPS7A4700RGW / TLV75733PDBV / TLV75718PDBV,stock VQFN-20 / SOT-23-5,In library & Sheet 2,Post-buck linear regulation + TLV1117-33 kept as library spare
+44,Negative -5V_A rail U12 + U15,MADS_IC:LM27761DSGR + TPS7A3301RGW,stock WSON-8 / VQFN-20,In library & Sheet 2,LM27761 CPOUT (-5.3V) -> TPS7A3301 regulated -5.00V (-5VA); LM27762DSSR kept in library
+45,500mA PTC resettable polyfuse F1,MADS_Passive:Fuse_PTC_1812,Fuse:Fuse_1812_4532Metric,In library & Sheet 2,Series input overcurrent protection
+46,Bidirectional TVS D1,MADS_Passive:TVS_BiDir_SMB,Diode_SMD:D_SMB,In library & Sheet 2,SMBJ24CA; verify surge clamp vs TPS54331 28V max VIN
+47,Reverse-polarity PMOS Q1 + 12V Zener D3,MADS_Passive:Q_PMOS_RPP_SOT23 + D_Zener_SOD123,SOT-23 / SOD-123,In library & Sheet 2,D3 clamps Vgs to 12V on 24V rail
+50,Common-mode choke FL1,MADS_Passive:L_CMC_4P,Inductor_SMD:L_CommonModeChoke_Coilank_ACM2012,In library & Sheet 5,CAN-FD bus EMI suppression + 60.4R+60.4R+4.7nF split termination
+51,Digital isolator + isolated DC-DC U16,MADS_IC:ISOW7741DFMR,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm,In library & Sheet 5,Galvanic isolation + 3.3V isolated supply (VSEL=GND_ISO) for CAN-FD
+52,CAN-FD transceiver U17 + J3 connector,MADS_IC:TCAN334D + J_CAN_3P,SOIC-8 / Phoenix 3P,In library & Sheet 5,Isolated CANH/CANL field interface
+-,Star Ground Net-Tie NT1,MADS_Passive:NetTie_Star_GND,NetTie:NetTie-2_SMD_Pad0.5mm,In library & Sheet 2,Joins GNDA (AGND) and GND (DGND) at single copper bridge beneath AD4003

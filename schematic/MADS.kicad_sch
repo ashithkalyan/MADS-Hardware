@@ -5,12 +5,106 @@
 	(uuid "7b1c6a52-3f0e-4f7e-9a41-6d2a8e0c1f01")
 	(paper "A3")
 	(title_block
-		(title "MADS - Micro-Anomaly Detection Sensor")
+		(title "MADS - Micro-Anomaly Detection Sensor (Top-Level Mixed-Signal Architecture)")
+		(date "2026-11-28")
+		(rev "1.0")
+		(company "MADS Team - SJBIT")
 	)
 	(lib_symbols)
+	(text "MADS SYSTEM ARCHITECTURE (5-SHEET HIERARCHICAL DESIGN)\n- Sheet 2 (power.kicad_sch): 24V Input Protection, TPS54331 +5.41V Buck + Pi Filter, TPS7A4700 (+5VA), LM27761+TPS7A3301 (-5VA), TLV75733 (+3V3), TLV75718 (+1V8), Star Ground NT1\n- Sheet 3 (ae_chain.kicad_sch): Triaxial PZT + AD8515 Driven Guard + OPA657 Charge Amp + OPA2890 4th-Order 100-500 kHz MFB BPF + ADA4945-1 + ADR4540 + AD4003 (18-bit, 2 MSPS)\n- Sheet 4 (cgs_chain.kicad_sch): 316L Stainless IDE Grease Probe + AD8515 R1/R2 Range Extender + AD7746 24-Bit Sigma-Delta CDC\n- Sheet 5 (mcu_comms.kicad_sch): STM32G474RET6 (170 MHz Cortex-M4F) + ISOW7741 Galvanic Isolator + TCAN334D CAN-FD + SWD/UART/LEDs"
+		(exclude_from_sim no)
+		(at 40.64 33.02 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3bc455e-381c-433b-a475-d29becdf50af")
+	)
+	(wire
+		(pts
+			(xy 142.24 154.94) (xy 228.6 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f337cd2-7c0c-498e-a45e-8ae31f3fcd27")
+	)
+	(wire
+		(pts
+			(xy 142.24 78.74) (xy 228.6 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32db0a9c-79b5-40b2-af4a-966f83b0f777")
+	)
+	(wire
+		(pts
+			(xy 142.24 99.06) (xy 228.6 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "413cc132-a8ad-43f2-a584-9768fc1bfebc")
+	)
+	(wire
+		(pts
+			(xy 142.24 68.58) (xy 228.6 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79068d58-0dc1-42c4-af6b-c7073a46c960")
+	)
+	(wire
+		(pts
+			(xy 142.24 165.1) (xy 228.6 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd37baa3-a475-46e9-ac3d-77124c7764e1")
+	)
+	(wire
+		(pts
+			(xy 142.24 58.42) (xy 228.6 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be662410-caf1-4f5c-a716-2baf4893b901")
+	)
+	(wire
+		(pts
+			(xy 142.24 88.9) (xy 228.6 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbe60ce1-028a-41f5-a50b-2192956bd3ed")
+	)
+	(wire
+		(pts
+			(xy 142.24 144.78) (xy 228.6 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece9c342-b6e2-437d-ab5e-9a0b3ebdb8ba")
+	)
 	(sheet
-		(at 60.96 50.8)
-		(size 60.96 40.64)
+		(at 40.64 200.66)
+		(size 101.6 45.72)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -25,18 +119,19 @@
 		)
 		(uuid "11111111-1111-4111-8111-111111111101")
 		(property "Sheetname" "Power & Protection"
-			(at 60.96 49.53 0)
+			(at 40.64 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.5 1.5)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 60.96 92.71 0)
+			(at 40.64 248.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -55,8 +150,8 @@
 		)
 	)
 	(sheet
-		(at 152.4 50.8)
-		(size 60.96 40.64)
+		(at 40.64 45.72)
+		(size 101.6 66.04)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -71,18 +166,19 @@
 		)
 		(uuid "11111111-1111-4111-8111-111111111102")
 		(property "Sheetname" "AE Analog Chain"
-			(at 152.4 49.53 0)
+			(at 40.64 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.5 1.5)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "ae_chain.kicad_sch"
-			(at 152.4 92.71 0)
+			(at 40.64 113.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -90,6 +186,56 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "ADC_CNV" input
+			(at 142.24 58.42 0)
+			(uuid "925c3461-811e-4a7d-a3e4-64b037699292")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_SCK" input
+			(at 142.24 68.58 0)
+			(uuid "f4595ab9-f3c1-474c-a775-64e9b8895ad1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_MISO" output
+			(at 142.24 78.74 0)
+			(uuid "7b47f242-564e-4ba1-a158-dc34f52209a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_MOSI" input
+			(at 142.24 88.9 0)
+			(uuid "5319619b-c632-489a-af75-191445d6be05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FDA_MODE" input
+			(at 142.24 99.06 0)
+			(uuid "7a679283-210d-4e98-a0a4-c494e810c849")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -101,8 +247,8 @@
 		)
 	)
 	(sheet
-		(at 60.96 116.84)
-		(size 60.96 40.64)
+		(at 40.64 132.08)
+		(size 101.6 48.26)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -117,18 +263,19 @@
 		)
 		(uuid "11111111-1111-4111-8111-111111111103")
 		(property "Sheetname" "CGS Capacitance Chain"
-			(at 60.96 115.57 0)
+			(at 40.64 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.5 1.5)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "cgs_chain.kicad_sch"
-			(at 60.96 158.75 0)
+			(at 40.64 182.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -136,6 +283,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "I2C1_SCL" input
+			(at 142.24 144.78 0)
+			(uuid "de8e4b3b-9836-4900-aacb-e04d61221d84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C1_SDA" bidirectional
+			(at 142.24 154.94 0)
+			(uuid "4da78c85-e13b-4e82-aa8d-cd647ec14d5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CDC_RDY_N" output
+			(at 142.24 165.1 0)
+			(uuid "c09465e5-75fd-4451-a771-2c278bcb971e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -147,8 +324,8 @@
 		)
 	)
 	(sheet
-		(at 152.4 116.84)
-		(size 60.96 40.64)
+		(at 228.6 45.72)
+		(size 127 134.62)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -163,18 +340,19 @@
 		)
 		(uuid "11111111-1111-4111-8111-111111111104")
 		(property "Sheetname" "MCU, ADC & Isolated CAN-FD"
-			(at 152.4 115.57 0)
+			(at 228.6 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.5 1.5)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "mcu_comms.kicad_sch"
-			(at 152.4 158.75 0)
+			(at 228.6 182.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -182,6 +360,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "ADC_CNV" output
+			(at 228.6 58.42 180)
+			(uuid "075bf194-d23e-4519-aa39-669418589d1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_SCK" output
+			(at 228.6 68.58 180)
+			(uuid "343a6581-24fe-4536-ace4-44150244eb24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_MISO" input
+			(at 228.6 78.74 180)
+			(uuid "82ceab4c-e00f-4477-a940-a49533fca357")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI1_MOSI" output
+			(at 228.6 88.9 180)
+			(uuid "a15ea8a3-a0b9-4b76-a9e9-c3c9431d487a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FDA_MODE" output
+			(at 228.6 99.06 180)
+			(uuid "f177470d-446e-4de3-a7fd-8a46917365f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C1_SCL" bidirectional
+			(at 228.6 144.78 180)
+			(uuid "52ce1bf9-9c0f-48af-a8ac-14986921f174")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C1_SDA" bidirectional
+			(at 228.6 154.94 180)
+			(uuid "65d4aca9-f504-44ee-a4cc-4a643e5f7f24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CDC_RDY_N" input
+			(at 228.6 165.1 180)
+			(uuid "30e9fb19-26fa-457b-aa0b-864a67d8e8bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

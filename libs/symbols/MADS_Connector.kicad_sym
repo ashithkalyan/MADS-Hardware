@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 7.08 0)
+			(at 0 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "J_CAN_3P"
-			(at 0 -7.08 0)
+			(at 0 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "J3: CAN-FD bus (CANH, CANL, shield/GND)"
+		(property "Description" "J3: Isolated CAN-FD field bus (CANH, CANL, SHIELD)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -194,7 +194,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 5.81 0)
+			(at 0 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -204,7 +204,7 @@
 			)
 		)
 		(property "Value" "J_Cal_2P"
-			(at 0 -5.81 0)
+			(at 0 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -235,7 +235,7 @@
 				)
 			)
 		)
-		(property "Description" "Calibration jumper/header"
+		(property "Description" "J7: CGS bench calibration reference capacitor jumper"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -303,8 +303,8 @@
 		)
 		(symbol "J_Cal_2P_0_1"
 			(rectangle
-				(start -2.54 3.81)
-				(end 2.54 -3.81)
+				(start -2.54 5.08)
+				(end 2.54 -5.08)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -316,7 +316,7 @@
 		)
 		(symbol "J_Cal_2P_1_1"
 			(pin passive line
-				(at -5.08 1.27 0)
+				(at -5.08 2.54 0)
 				(length 2.54)
 				(name "1"
 					(effects
@@ -334,7 +334,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -1.27 0)
+				(at -5.08 0 0)
 				(length 2.54)
 				(name "2"
 					(effects
@@ -361,7 +361,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 5.81 0)
+			(at 0 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -371,7 +371,7 @@
 			)
 		)
 		(property "Value" "J_Power_2P"
-			(at 0 -5.81 0)
+			(at 0 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -402,7 +402,7 @@
 				)
 			)
 		)
-		(property "Description" "J2: 12-24V DC supply input (pin1=+VIN, pin2=GND)"
+		(property "Description" "J5: 24V DC industrial supply input (pin1=+24V_IN, pin2=GND)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -470,8 +470,8 @@
 		)
 		(symbol "J_Power_2P_0_1"
 			(rectangle
-				(start -2.54 3.81)
-				(end 2.54 -3.81)
+				(start -2.54 5.08)
+				(end 2.54 -5.08)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -482,8 +482,8 @@
 			)
 		)
 		(symbol "J_Power_2P_1_1"
-			(pin power_in line
-				(at -5.08 1.27 0)
+			(pin passive line
+				(at -5.08 2.54 0)
 				(length 2.54)
 				(name "+VIN"
 					(effects
@@ -500,8 +500,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -5.08 -1.27 0)
+			(pin passive line
+				(at -5.08 0 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -528,7 +528,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 9.62 0)
+			(at 0 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -538,7 +538,7 @@
 			)
 		)
 		(property "Value" "J_SWD_5P"
-			(at 0 -9.62 0)
+			(at 0 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -569,7 +569,7 @@
 				)
 			)
 		)
-		(property "Description" "SWD programming header (3V3, SWDIO, SWCLK, NRST, GND)"
+		(property "Description" "J4: SWD programming header (3V3, SWDIO, SWCLK, NRST, GND)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -649,7 +649,7 @@
 			)
 		)
 		(symbol "J_SWD_5P_1_1"
-			(pin power_out line
+			(pin passive line
 				(at -5.08 5.08 0)
 				(length 2.54)
 				(name "3V3"
@@ -721,7 +721,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at -5.08 -5.08 0)
 				(length 2.54)
 				(name "GND"
@@ -749,7 +749,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 7.08 0)
+			(at 0 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -759,7 +759,7 @@
 			)
 		)
 		(property "Value" "J_UART_3P"
-			(at 0 -7.08 0)
+			(at 0 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -790,7 +790,7 @@
 				)
 			)
 		)
-		(property "Description" "UART debug header (TX, RX, GND)"
+		(property "Description" "J6: UART telemetry header (TX, RX, GND)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -906,7 +906,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at -5.08 -2.54 0)
 				(length 2.54)
 				(name "GND"
@@ -933,8 +933,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 0 4.54 0)
+		(property "Reference" "TP"
+			(at 0 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -944,7 +944,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 0 -4.54 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -975,7 +975,7 @@
 				)
 			)
 		)
-		(property "Description" "PCB test point"
+		(property "Description" "PCB analog/power test point"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

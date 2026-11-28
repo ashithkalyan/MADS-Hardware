@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 7.08 0)
+			(at 0 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "IDE_Grease_Probe"
-			(at 0 -7.08 0)
+			(at 0 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "Interdigital-electrode grease probe via triaxial cable (signal, guard, shield). Footprint placeholder until M10 bulkhead/connector verified"
+		(property "Description" "J2: 316L stainless IDE capacitive grease probe (1=DRIVE_EXC, 2=SENSE_IN, 3=SHIELD_GUARD)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -133,7 +133,7 @@
 			(pin passive line
 				(at -5.08 2.54 0)
 				(length 2.54)
-				(name "SIG"
+				(name "DRIVE_EXC"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -151,7 +151,7 @@
 			(pin passive line
 				(at -5.08 0 0)
 				(length 2.54)
-				(name "GUARD"
+				(name "SENSE_IN"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -169,7 +169,7 @@
 			(pin passive line
 				(at -5.08 -2.54 0)
 				(length 2.54)
-				(name "SHIELD"
+				(name "SHIELD_GUARD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -194,7 +194,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 0 5.81 0)
+			(at 0 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -204,7 +204,7 @@
 			)
 		)
 		(property "Value" "PZT5H_AE_Sensor"
-			(at 0 -5.81 0)
+			(at 0 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -213,7 +213,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -235,7 +235,7 @@
 				)
 			)
 		)
-		(property "Description" "PZT-5H acoustic-emission sensor interface (signal, return/shield). Footprint placeholder until mechanical interface fixed"
+		(property "Description" "J1: PZT-5H acoustic emission sensor via triaxial cable (1=AE_CORE, 2=GUARD, 3=CHASSIS)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -303,8 +303,8 @@
 		)
 		(symbol "PZT5H_AE_Sensor_0_1"
 			(rectangle
-				(start -2.54 3.81)
-				(end 2.54 -3.81)
+				(start -2.54 5.08)
+				(end 2.54 -5.08)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -316,9 +316,9 @@
 		)
 		(symbol "PZT5H_AE_Sensor_1_1"
 			(pin passive line
-				(at -5.08 1.27 0)
+				(at -5.08 2.54 0)
 				(length 2.54)
-				(name "SIG"
+				(name "AE_CORE"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -334,9 +334,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -1.27 0)
+				(at -5.08 0 0)
 				(length 2.54)
-				(name "RTN"
+				(name "GUARD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -344,6 +344,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 2.54)
+				(name "CHASSIS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
