@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MADS_IC")(type "KiCad")(uri "${KIPRJMOD}/../libs/symbols/MADS_IC.kicad_sym")(options "")(descr "MADS ICs"))
+  (lib (name "MADS_Passive")(type "KiCad")(uri "${KIPRJMOD}/../libs/symbols/MADS_Passive.kicad_sym")(options "")(descr "MADS passives and protection"))
+  (lib (name "MADS_Connector")(type "KiCad")(uri "${KIPRJMOD}/../libs/symbols/MADS_Connector.kicad_sym")(options "")(descr "MADS connectors, headers, test points"))
+  (lib (name "MADS_Sensor")(type "KiCad")(uri "${KIPRJMOD}/../libs/symbols/MADS_Sensor.kicad_sym")(options "")(descr "MADS sensor interfaces"))
+)

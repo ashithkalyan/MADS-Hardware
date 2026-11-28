@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MADS")(type "KiCad")(uri "${KIPRJMOD}/../libs/footprints/MADS.pretty")(options "")(descr "MADS custom footprints"))
+)

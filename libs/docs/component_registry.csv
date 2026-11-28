@@ -1,0 +1,41 @@
+Req_No,Component,Library_Symbol,Footprint_Source,Status,Notes
+1,PZT 5H element,MADS_Sensor:PZT5H_AE_Sensor,placeholder header,In library,Interface symbol only - physical part is mechanical
+2,316 stainless IDE electrodes,MADS_Sensor:IDE_Grease_Probe,placeholder header,In library,Interface symbol only
+3,PEEK probe tip,-,-,Mechanical only,No schematic symbol
+4,Triaxial PTFE cable,MADS_Sensor:IDE_Grease_Probe,-,In library,Represented by SIG/GUARD/SHIELD pins
+6-8 10-14,Probe body / spring / O-rings / enclosure / gasket / fasteners / brackets / standoffs / glands,-,-,Mechanical only,Track in mechanical BOM not schematic
+15,Conductive epoxy,-,-,Mechanical only,Assembly consumable
+16,OPA657,MADS_IC:OPA657U,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library,Pinout needs 2nd-person verification
+17,AD8515,MADS_IC:AD8515ARTZ,Package_TO_SOT_SMD:SOT-23-5,In library,Pinout needs 2nd-person verification
+18,ADA4945-1,MADS_IC:ADA4945-1ACPZ,Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias,In library,Conditional (Architecture A) - verify LFCSP-16 pinout vs datasheet
+19-22,Filter R/C parts,MADS_Passive:R_MF_0603 / C_NP0_0603 / C_X7R_0603,stock 0603,In library,Set Value+Tolerance per instance
+23,I2C pull-ups,MADS_Passive:R_0603,stock 0603,In library,
+24,100nF + 10uF X7R,MADS_Passive:C_X7R_0603 / C_X7R_0805,stock,In library,
+25,Bulk capacitor X7R,MADS_Passive:C_X7R_0805,stock,In library,Voltage rating per rail
+26,Buck inductor / chokes,MADS_Passive:L_Power,TBD,In library,Footprint set when part chosen
+27,Ferrite beads,MADS_Passive:FerriteBead_0603,stock,In library,
+28,AD7746,MADS_IC:AD7746BRUZ,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,In library,Pinout needs 2nd-person verification
+29-30,R1/R2 range network and reference caps,MADS_Passive,stock,In library,Values TBD in schematic
+31,Precision voltage reference (4.096V),MADS_IC:ADR4540BRZ,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library,For AD4003 REF - verify pinout vs datasheet
+32,AD4003,MADS_IC:AD4003BRMZ,Package_SO:MSOP-10_3x3mm_P0.5mm,In library,Architecture B only - verify pinout vs datasheet
+33,STM32G431CB,KiCad stock MCU_ST_STM32G4:STM32G431CBUx,stock,Use KiCad stock,Do not duplicate
+34,FPGA MachXO3LF-6900,-,-,PENDING,Package TBD - AD7625 Architecture A only
+-,AD7625,-,-,PENDING,Architecture A - add when chosen
+37,SWD header,MADS_Connector:J_SWD_5P,stock,In library,
+38,UART header,MADS_Connector:J_UART_3P,stock,In library,
+39,Status LED + resistor,MADS_Passive:LED_0603 + R_0603,stock,In library,
+40,Test points / cal header,MADS_Connector:TestPoint / J_Cal_2P,stock,In library,
+41,12-24V input (J2),MADS_Connector:J_Power_2P,stock,In library,
+42,TPS54331,MADS_IC:TPS54331DDA,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.81mm,In library,HOLD-POINT 28V max input - verify pinout
+43,TLV75733 / TLV1117-33,MADS_IC:TLV75733PDBV / TLV1117-33,stock,In library,Pick one
+44,LM27761 / LM27762 + TPS7A33,MADS_IC:LM27761DSGR / LM27762DSSR / TPS7A3301RGW,stock WSON/VQFN,In library,Verify pinouts vs datasheets before layout
+45,PTC fuse,MADS_Passive:Fuse_PTC_1812,stock,In library,Rating TBD
+46,TVS,MADS_Passive:TVS_SMB,Diode_SMD:D_SMB,In library,HOLD-POINT clamp vs 28V
+47,Reverse polarity P-MOSFET,MADS_Passive:Q_PMOS_RPP_SOT23,Package_TO_SOT_SMD:SOT-23,In library,Verify GSD pinout vs chosen MPN
+48-49,Power filter parts / flying caps,MADS_Passive,stock,In library,
+50,Common-mode choke,MADS_Passive:L_CMC_4P,Inductor_SMD:L_CommonModeChoke_Coilank_ACM2012,In library,Optional EMI filter - verify footprint vs chosen MPN
+51,Digital isolator + isolated DC/DC,MADS_IC:ISOW7741DFMR,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm,In library,Verify 3/1 channel direction for CAN TXD/RXD/STB
+52,CAN-FD transceiver U9 TCAN334,MADS_IC:TCAN334D,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,In library,Verify pinout vs TI TCAN334 datasheet
+53,J2 power connector,MADS_Connector:J_Power_2P,stock,In library,
+54,J3 CAN-FD connector,MADS_Connector:J_CAN_3P,stock,In library,
+55-59,M10 bulkhead / cabling / IDC / glands,-,-,PENDING / Mechanical,Not verified
